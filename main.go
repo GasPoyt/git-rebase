@@ -3,5 +3,5 @@ package main
 import "fmt"
 
 func main() {
-    fmt.Println("Hello from develop branch!")
+    fmt.Println("Hello from feature branch!")
 }
